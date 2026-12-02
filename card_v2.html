@@ -39,13 +39,13 @@
   #card {
     width: 1080px;
     height: 1080px;
-    padding: 34px;
+    padding: 32px;
     background-color: var(--bg);
     background-image: radial-gradient(rgba(17, 17, 17, 0.09) 1.25px, transparent 0);
     background-size: 16px 16px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 15px;
   }
 
   .mono {
@@ -58,13 +58,13 @@
     color: var(--bg);
     border: var(--border);
     box-shadow: var(--shadow);
-    padding: 14px 20px;
+    padding: 13px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
     font-weight: 800;
-    font-size: 20px;
+    font-size: 19px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
   }
@@ -73,8 +73,8 @@
     background: var(--accent-coral);
     color: var(--ink);
     border: 3px solid var(--bg);
-    padding: 5px 14px;
-    font-size: 17px;
+    padding: 4px 14px;
+    font-size: 16px;
     font-weight: 900;
     white-space: nowrap;
   }
@@ -84,7 +84,7 @@
     background: var(--hero-bg);
     border: var(--border);
     box-shadow: var(--shadow);
-    padding: 20px 24px;
+    padding: 18px 24px;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -117,7 +117,7 @@
   }
 
   .workout-title {
-    font-size: 48px;
+    font-size: 46px;
     font-weight: 950;
     line-height: 1.04;
     letter-spacing: -0.02em;
@@ -125,7 +125,7 @@
   }
 
   .workout-sub {
-    font-size: 19px;
+    font-size: 18px;
     font-weight: 700;
   }
 
@@ -139,7 +139,7 @@
   .target-box {
     border: 3px solid var(--ink);
     box-shadow: var(--shadow-sm);
-    padding: 9px 14px;
+    padding: 9px 16px;
     display: flex;
     align-items: baseline;
     justify-content: space-between;
@@ -158,7 +158,7 @@
   }
 
   .target-val {
-    font-size: 24px;
+    font-size: 25px;
     font-weight: 950;
     letter-spacing: -0.02em;
     white-space: nowrap;
@@ -168,7 +168,7 @@
   .main-grid {
     flex: 1;
     display: grid;
-    grid-template-columns: 1fr 1.15fr;
+    grid-template-columns: 0.95fr 1.25fr;
     gap: 18px;
     min-height: 0;
   }
@@ -185,22 +185,22 @@
   .panel-title {
     background: var(--ink);
     color: var(--bg);
-    padding: 10px 18px;
-    font-size: 17px;
+    padding: 11px 20px;
+    font-size: 18px;
     font-weight: 900;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
 
   .panel-list {
-    padding: 16px 20px;
+    padding: 20px 22px;
     list-style: none;
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: space-between;
     flex: 1;
-    gap: 10px;
-    font-size: 21px;
+    gap: 12px;
+    font-size: 24px;
     font-weight: 650;
     line-height: 1.28;
   }
@@ -208,12 +208,13 @@
   .panel-list li {
     display: flex;
     align-items: flex-start;
-    gap: 10px;
+    gap: 12px;
   }
 
   .bullet {
     font-weight: 950;
     flex-shrink: 0;
+    line-height: 1.28;
   }
 
   /* Footer Protocol Strip */
@@ -244,7 +245,7 @@
   <main id="card">
     <header class="header">
       <span class="mono" id="badge">TRAIL DE FICALHO 2027</span>
-      <span class="date-pill mono" id="day-label">TUE 24 NOV</span>
+      <span class="date-pill mono" id="day-label">WED, DEC 2</span>
     </header>
 
     <section class="hero" id="hero-card">
@@ -252,8 +253,8 @@
         <span class="tag mono" id="session-tag">PRIMARY SESSION</span>
         <span class="body-rule mono" id="body-rule">BODY &le; 2/10</span>
       </div>
-      <div class="workout-title" id="training-title">6 KM FLAT EASY RUN</div>
-      <div class="workout-sub mono" id="training-sub">HR &lt; 142 BPM &bull; PHASE 1 BASE</div>
+      <div class="workout-title" id="training-title">STRENGTH A: SQUAT, OHP, BSS &amp; ROW</div>
+      <div class="workout-sub mono" id="training-sub">RIR 2–3 &bull; SLOW ECCENTRIC GASTROC RAISES &bull; COPENHAGEN PLANK</div>
     </section>
 
     <section class="targets-strip">
@@ -267,7 +268,7 @@
       </div>
       <div class="target-box water">
         <span class="target-label mono">H2O</span>
-        <span class="target-val mono" id="water">3.0L</span>
+        <span class="target-val mono" id="water">3L</span>
       </div>
     </section>
 
@@ -298,26 +299,35 @@
   };
 
   const fallbackData = {
-    Badge: "FICALHO 50K // PH.1",
-    Day_Label: "Tue, Nov 24",
-    Subtitle: "6 km flat easy run • HR < 142 bpm",
+    Badge: "TRAIL DE FICALHO 2027 • W2",
+    Day_Label: "Wednesday, Dec 2",
+    Subtitle: "RIR 2–3 • Slow eccentric gastroc raises • Copenhagen plank",
     Kcal: "2,700",
     Protein: "160g",
-    Water: "3.0L",
+    Water: "3L",
     Body_Rule: "Body ≤ 2/10",
-    Training_Type: "RUN",
-    Training_Title: "6 km Flat Easy Run",
-    Training_Sub: "Easy aerobic pace • HR < 142 bpm",
-    Morning_Stack: "30mg Elvanse • Vivo WHOLE + ½ Vegan Pro + 350ml Oat Milk • 5g Creatine • 2ml Omega-3 • 0.5ml D3/K2",
-    Focus_Hydration: "Coffee/Tea + 200mg L-Theanine • Cutoff 14:00 • Mag Glycinate PM",
-    Lunch: "Rugbrød Plate: Eggs, Cheese & Greens",
-    Snack: "350ml Kefir + 1 Scoop Vegan Pro + Fruit",
-    Dinner: "Rice, Beans & Tofu Bowl"
+    Training_Type: "LIFT",
+    Training_Title: "Strength A: Squat, OHP, BSS & Row",
+    Training_Sub: "RIR 2–3 • Slow eccentric gastroc raises • Copenhagen plank",
+    Morning_Stack: "30mg Elvanse • Vivo WHOLE + ½ Vegan Pro + 350ml Havredrik • 5g Creatine • 2ml Omega-3 • 0.5ml D3/K2 • Banana & walnuts",
+    Focus_Hydration: "Coffee/Tea + 200mg L-Theanine (Cutoff 14:00) • Mag Glycinate PM",
+    Lunch: "Rugbrød Plate: 3 Eggs, 60g Cheese & Avocado (~44g)",
+    Snack: "Post-Lift: 350ml Kefir + 1 Scoop Vegan Pro + Oat Bar (~38g)",
+    Dinner: "10-Min Red Lentil Pasta + Pesto + 150g Edamame + Mozzarella (~48g)"
   };
 
   const d = window.__CARD_DATA__ || fallbackData;
   const heroColor = THEMES[(d.Training_Type || "").toUpperCase()] || THEMES.RUN;
   document.documentElement.style.setProperty("--hero-bg", heroColor);
+
+  function formatWater(val) {
+    const raw = String(val || "3L").trim();
+    const cleaned = raw.replace(/\s*water$/i, "").trim();
+    if (/l$/i.test(cleaned)) {
+      return cleaned.replace(/l$/i, "L");
+    }
+    return `${cleaned}L`;
+  }
 
   function renderList(elId, items) {
     const ul = document.getElementById(elId);
@@ -341,13 +351,13 @@
   document.getElementById("training-title").textContent = d.Training_Title || fallbackData.Training_Title;
   document.getElementById("training-sub").textContent = d.Training_Sub || d.Subtitle || fallbackData.Training_Sub;
 
-  document.getElementById("kcal").textContent = (d.Kcal || fallbackData.Kcal).replace(/\s*kcal$/i, "");
-  document.getElementById("protein").textContent = (d.Protein || fallbackData.Protein).replace(/\s*PRO$/i, "");
-  document.getElementById("water").textContent = (d.Water || fallbackData.Water).replace(/\s*Water$/i, "L");
+  document.getElementById("kcal").textContent = String(d.Kcal || fallbackData.Kcal).replace(/\s*kcal$/i, "").trim();
+  document.getElementById("protein").textContent = String(d.Protein || fallbackData.Protein).replace(/\s*pro$/i, "").trim();
+  document.getElementById("water").textContent = formatWater(d.Water || fallbackData.Water);
 
   const stackItems = Array.isArray(d.Morning_Stack_List)
     ? d.Morning_Stack_List
-    : (d.Morning_Stack || fallbackData.Morning_Stack).split(/\s*[•|]\s*/);
+    : String(d.Morning_Stack || fallbackData.Morning_Stack).split(/\s*[•|]\s*/);
 
   const fuelItems = [
     d.Lunch ? `LUNCH: ${d.Lunch}` : `LUNCH: ${fallbackData.Lunch}`,
